@@ -1,5 +1,6 @@
 # Målpinde
 
+
 1. Eleven kan skelne mellem override og overload af metoder.  
 2. Eleven kan begrunde valget af "access modifiers"/virkefelter.  
 3. Eleven kan oprette og implementere et selvudviklet interface.  
