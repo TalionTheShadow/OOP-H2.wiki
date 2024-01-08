@@ -13,3 +13,4 @@
 11. Eleven kan benytte frameworkets klasser til asynkron programmering, der håndterer problemerne med Thread Safety og synkronisering.  
 12. Eleven kan oprette en multitrådet applikation samt redegøre for potentielle udfordringer i forhold til tråde, herunder dead locks, live locks og data race.  
 13. Eleven kan redegøre for mulighederne ved at anvende anonyme metoder og Lambda metoder.  
+
