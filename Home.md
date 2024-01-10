@@ -18,7 +18,8 @@ class DerivedClass : BaseClass
     {
         Console.WriteLine("Derived class display");
     }
-}```
+}
+```
 2. Eleven kan begrunde valget af "access modifiers"/virkefelter.  
 3. Eleven kan oprette og implementere et selvudviklet interface.  
 4. Eleven kan benytte funktion pointer/callback.  
