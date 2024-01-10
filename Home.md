@@ -21,7 +21,25 @@ class DerivedClass : BaseClass
     }
 }
 ```
+
+* Et overload er
+Eksempel i C#
+``` 
+class Calculator
+{
+    public int Add(int a, int b)
+    {
+        return a + b;
+    }
+
+    public double Add(double a, double b)
+    {
+        return a + b;
+    }
+}
+```
 2. Eleven kan begrunde valget af "access modifiers"/virkefelter.  
+
 3. Eleven kan oprette og implementere et selvudviklet interface.  
 4. Eleven kan benytte funktion pointer/callback.  
 5. Eleven kan udarbejde UML klassediagrammer.  
