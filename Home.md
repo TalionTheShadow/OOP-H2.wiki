@@ -4,7 +4,8 @@
 1. Eleven kan skelne mellem override og overload af metoder.  
 * Når du arver fra en baseklasse kan du "override" en method, hvilket laver en ny implementering i klassen
 Eksempel i C#
-```class BaseClass
+```
+class BaseClass
 {
     public virtual void Display()
     {
