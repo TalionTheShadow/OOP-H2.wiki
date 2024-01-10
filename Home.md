@@ -2,6 +2,8 @@
 
 
 1. Eleven kan skelne mellem override og overload af metoder.  
+* Når du arver fra en baseklasse kan du "override" en method, hvilket laver en ny implementering i klassen
+
 2. Eleven kan begrunde valget af "access modifiers"/virkefelter.  
 3. Eleven kan oprette og implementere et selvudviklet interface.  
 4. Eleven kan benytte funktion pointer/callback.  
